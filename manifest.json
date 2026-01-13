@@ -1,0 +1,19 @@
+
+{
+  "name": "JumpUp! Extreme",
+  "short_name": "JumpUp!",
+  "description": "Infinite 2D jumper for Android",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3039/3039430.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
